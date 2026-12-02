@@ -1,0 +1,51 @@
+name: Bug report
+description: Something does not work as described in the README
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for reporting. Please search the existing issues first, in case it is already known.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: command
+    attributes:
+      label: Command you ran
+      description: The exact command, for example `python train.py --preset small --minutes 10 --out runs/first`
+      render: bash
+    validations:
+      required: true
+  - type: textarea
+    id: error
+    attributes:
+      label: Full error or output
+      description: Paste the whole traceback or the wrong output.
+      render: text
+  - type: dropdown
+    id: device
+    attributes:
+      label: Device
+      options:
+        - Apple Silicon GPU (MPS)
+        - NVIDIA GPU (CUDA)
+        - CPU only
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: OS, Python and PyTorch versions
+      placeholder: "macOS 15.2, Python 3.12.4, torch 2.8.0"
+    validations:
+      required: true
+  - type: checkboxes
+    id: tests
+    attributes:
+      label: Tests
+      options:
+        - label: I ran `python -m pytest -q` and noted the result above.

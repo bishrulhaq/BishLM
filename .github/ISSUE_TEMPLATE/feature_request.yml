@@ -1,0 +1,28 @@
+name: Feature request or idea
+description: Suggest a new idea, preset, dataset or improvement
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: The idea
+      description: What would you like BishLM to do, and why?
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Where it comes from
+      description: If it is borrowed from a paper or a model, link the source.
+  - type: textarea
+    id: test
+    attributes:
+      label: How would we know it works?
+      description: A test, a number to compare (loss, speed), or a sample output.
+  - type: checkboxes
+    id: switch
+    attributes:
+      label: Fit with the project
+      options:
+        - label: It can have an on/off switch in `bishlm/config.py`, like the other ideas.
+        - label: I am happy to open a pull request for it.

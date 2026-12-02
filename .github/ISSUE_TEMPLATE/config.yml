@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Step-by-step article
+    url: https://bishrulhaq.com/posts/build-your-own-ai-at-home
+    about: How every part of BishLM works, with the training runs and results.
+  - name: Report a security problem
+    url: https://github.com/bishrulhaq/BishLM/security/advisories/new
+    about: Please report security problems privately, not as a public issue.
